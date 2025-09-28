@@ -41,7 +41,7 @@ def get_prediction():
 
 
     # load ML trained model 
-    with open("Model/model_1.pkl", 'rb') as obj:
+    with open("model.pkl", 'rb') as obj:
         mymodel = pickle.load(obj)
 
     # make prediction on user data 
